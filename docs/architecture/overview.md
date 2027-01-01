@@ -21,7 +21,7 @@
 
 ## Data
 
-PostgreSQL with PostGIS stores venue coordinates and supports radius/map-bound queries. Redis and Celery will be added for status expiry, aggregation refresh, notifications, and media processing.
+Production will use PostgreSQL with PostGIS for venue coordinates and radius/map-bound queries. The current local API uses SQLite with indexed latitude/longitude decimal fields so the first domain/API slice can run without infrastructure. Redis and Celery will be added for status expiry, aggregation refresh, notifications, and media processing.
 
 ## Core rule
 
