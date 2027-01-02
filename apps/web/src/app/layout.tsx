@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import OpeningSplash from "./OpeningSplash";
 
 export const metadata: Metadata = {
   title: "SWAYGO — Discover. Connect. Go.",
@@ -9,7 +10,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        <OpeningSplash />
+        {children}
+      </body>
     </html>
   );
 }
